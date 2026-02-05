@@ -1,16 +1,28 @@
-# React + Vite
+# 💸 Control de Pagos Personal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada en **React** para la gestión financiera personal. Permite llevar un registro detallado de deudores, abonos, cargos y generar reportes profesionales en PDF.
 
-Currently, two official plugins are available:
+> **Nota:** Este proyecto utiliza `LocalStorage` para la persistencia de datos, asegurando que la información se mantenga privada en el dispositivo del usuario.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## ⚙️ Funcionalidades Principales
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Gestión de Deudores (CRUD):** Agregar, editar y eliminar personas con deuda.
+- **Control de Transacciones:**
+  - Registro de cargos (aumenta la deuda).
+  - Registro de abonos (disminuye la deuda).
+  - Cálculo automático de saldos en tiempo real.
+- **Reportes PDF:** Generación de estados de cuenta detallados con `jsPDF`.
+- **Persistencia de Datos:** Los datos no se pierden al recargar (LocalStorage).
+- **Interfaz Moderna:** Diseño Responsive con Sidebar oscuro y tarjetas (CSS puro).
 
-## Expanding the ESLint configuration
+## 🛠️ Tecnologías Utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Este proyecto fue creado como práctica de ingeniería de software moderna:
+
+- **Core:** [React 18](https://reactjs.org/) + [Vite](https://vitejs.dev/)
+- **Estilos:** CSS3 Custom Properties (Variables) & Flexbox/Grid Layout
+- **Librerías Clave:**
+  - `jspdf` & `jspdf-autotable`: Para la generación de reportes.
+  - `sweetalert2`: Para notificaciones y modales interactivos.
+
